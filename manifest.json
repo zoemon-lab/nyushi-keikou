@@ -1,0 +1,27 @@
+{
+  "name": "ニュウシケイコウ｜入試の出題傾向",
+  "short_name": "ニュウシケイコウ",
+  "description": "先生が手元の過去問を見ながら、年度・大問・小問・単元・形式（計算／文章題／証明／作図／説明…）・配点・公表された正答率を入力すると、単元×年度の配点ヒートマップ、よく出る単元ランキング、形式の割合、正答率が低い問題の一覧を自動で作ります。ク",
+  "id": "/nyushi-keikou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be185d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
